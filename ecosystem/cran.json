@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T12:44:51.053Z",
+  "generated_at": "2026-12-28T13:58:35.861Z",
   "source": "https://cran.r-project.org/src/contrib/PACKAGES",
   "titles_source": "https://cran.r-project.org/web/packages/available_packages_by_name.html",
   "downloads_source": "https://cranlogs.r-pkg.org/top/last-month/100",
   "downloads_window": {
-    "start": "2026-11-20T00:00:00.000Z",
-    "end": "2026-12-19T00:00:00.000Z"
+    "start": "2026-11-27T00:00:00.000Z",
+    "end": "2026-12-26T00:00:00.000Z"
   },
-  "total_packages": 26147,
+  "total_packages": 26206,
   "packages": [
     {
       "name": "a11yShiny",
@@ -199,7 +199,7 @@
       "name": "abind",
       "version": "1.4-8",
       "title": "Combine Multidimensional Arrays",
-      "downloads_last_month": 730134
+      "downloads_last_month": 673495
     },
     {
       "name": "abjData",
@@ -1415,7 +1415,7 @@
     },
     {
       "name": "adlaplace",
-      "version": "0.8.1",
+      "version": "0.8.2",
       "title": "Laplace Approximations Using Automatic Differentiation",
       "downloads_last_month": null
     },
@@ -1787,7 +1787,7 @@
     },
     {
       "name": "AeroSampleR",
-      "version": "0.3.0",
+      "version": "0.5.0",
       "title": "Estimate Aerosol Particle Collection Through Sample Lines",
       "downloads_last_month": null
     },
@@ -2633,7 +2633,7 @@
     },
     {
       "name": "AIscreenR",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "title": "AI Screening Tools in R for Systematic Reviewing",
       "downloads_last_month": null
     },
@@ -4439,7 +4439,7 @@
     },
     {
       "name": "approxOT",
-      "version": "1.3",
+      "version": "1.3.1",
       "title": "Approximate and Exact Optimal Transport Methods",
       "downloads_last_month": null
     },
@@ -5309,7 +5309,7 @@
     },
     {
       "name": "arules",
-      "version": "1.7.15",
+      "version": "1.7.16",
       "title": "Mining Association Rules and Frequent Itemsets",
       "downloads_last_month": null
     },
@@ -5491,7 +5491,7 @@
       "name": "askpass",
       "version": "1.2.1",
       "title": "Password Entry Utilities for R, Git, and SSH",
-      "downloads_last_month": 592254
+      "downloads_last_month": 544854
     },
     {
       "name": "asleep",
@@ -7045,7 +7045,7 @@
       "name": "backports",
       "version": "1.5.1",
       "title": "Reimplementations of Functions Introduced Since R-3.0.0",
-      "downloads_last_month": 831730
+      "downloads_last_month": 770608
     },
     {
       "name": "backtest",
@@ -7543,7 +7543,7 @@
       "name": "base64enc",
       "version": "0.1-6",
       "title": "Tools for 'base64' Encoding",
-      "downloads_last_month": 937670
+      "downloads_last_month": 889747
     },
     {
       "name": "base64url",
@@ -7769,7 +7769,7 @@
     },
     {
       "name": "baskwrap",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "title": "Wrapper Package for Several Basket Trial R Packages",
       "downloads_last_month": null
     },
@@ -9904,6 +9904,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "betascoreBP",
+      "version": "0.1.0",
+      "title": "Robust Breusch-Pagan and Koenker Tests for Heteroscedasticity",
+      "downloads_last_month": null
+    },
+    {
       "name": "betaselectr",
       "version": "0.2.5",
       "title": "Betas-Select in Structural Equation Models and Linear Models",
@@ -10189,7 +10195,7 @@
       "name": "BH",
       "version": "1.93.0-1",
       "title": "Boost C++ Header Files",
-      "downloads_last_month": 670829
+      "downloads_last_month": 637526
     },
     {
       "name": "BHAI",
@@ -11671,7 +11677,7 @@
       "name": "bit64",
       "version": "4.8.6",
       "title": "A S3 Class for Vectors of 64bit Integers",
-      "downloads_last_month": 575826
+      "downloads_last_month": 517204
     },
     {
       "name": "bitfield",
@@ -12544,6 +12550,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "bnmops",
+      "version": "0.1.0",
+      "title": "Hybrid Bayesian Network Using Mixtures of Polynomials with Tails (tMoPs)",
+      "downloads_last_month": null
+    },
+    {
       "name": "bnns",
       "version": "1.0.0",
       "title": "Bayesian Neural Network with 'Stan'",
@@ -12631,6 +12643,12 @@
       "name": "bocel",
       "version": "0.1.0",
       "title": "Access the Brazilian Elective Office Occupancy Database (BOCEL)",
+      "downloads_last_month": null
+    },
+    {
+      "name": "bodcheck",
+      "version": "0.1.0",
+      "title": "Checks Before Building Benefit-of-the-Doubt Composite Indicators",
       "downloads_last_month": null
     },
     {
@@ -12838,6 +12856,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "bonsaiforest2",
+      "version": "0.1.0",
+      "title": "Flexible Bayesian Shrinkage Models for Subgroup Analysis",
+      "downloads_last_month": null
+    },
+    {
       "name": "bonsaisitter",
       "version": "0.1.2",
       "title": "Bindings to the 'Tree-Sitter' Parsing Library",
@@ -12991,6 +13015,12 @@
       "name": "bootkmeans",
       "version": "1.0.0",
       "title": "A Bootstrap Augmented k-Means Algorithm for Fuzzy Partitions",
+      "downloads_last_month": null
+    },
+    {
+      "name": "bootlace",
+      "version": "0.1.0",
+      "title": "Bootstrap Inference and Plots for Logistic, Emax and Cox Models",
       "downloads_last_month": null
     },
     {
@@ -14131,7 +14161,7 @@
       "name": "bslib",
       "version": "0.12.0",
       "title": "Custom 'Bootstrap' 'Sass' Themes for 'shiny' and 'rmarkdown'",
-      "downloads_last_month": 1272036
+      "downloads_last_month": 1199907
     },
     {
       "name": "bslibdash",
@@ -14831,7 +14861,7 @@
     },
     {
       "name": "c14",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "title": "Tidy Radiocarbon Data",
       "downloads_last_month": null
     },
@@ -14941,7 +14971,7 @@
       "name": "cachem",
       "version": "1.1.0",
       "title": "Cache R Objects with Automatic Pruning",
-      "downloads_last_month": 903364
+      "downloads_last_month": 849853
     },
     {
       "name": "cacIRT",
@@ -15112,6 +15142,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "calibcheck",
+      "version": "0.1.0",
+      "title": "Audit Normalized Calibration Weights",
+      "downloads_last_month": null
+    },
+    {
       "name": "CALIBERrfimpute",
       "version": "1.0-8",
       "title": "Multiple Imputation Using MICE and Random Forest",
@@ -15193,7 +15229,7 @@
       "name": "callr",
       "version": "3.8.0",
       "title": "Call R from R",
-      "downloads_last_month": 970125
+      "downloads_last_month": 918286
     },
     {
       "name": "callsync",
@@ -15307,6 +15343,12 @@
       "name": "camsRad",
       "version": "0.3.0",
       "title": "Client for CAMS Radiation Service",
+      "downloads_last_month": null
+    },
+    {
+      "name": "caMST",
+      "version": "1.0.0",
+      "title": "Mixed Computerized Adaptive Multistage Testing",
       "downloads_last_month": null
     },
     {
@@ -15520,6 +15562,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "capre",
+      "version": "0.3.0",
+      "title": "Causal Price-Elastic Recourse with Graph Gating",
+      "downloads_last_month": null
+    },
+    {
       "name": "Capsule",
       "version": "0.2.0",
       "title": "Comprehensive Reproducibility Framework for R and Bioinformatics Analysis",
@@ -15613,6 +15661,12 @@
       "name": "carbonr",
       "version": "0.2.7",
       "title": "Calculate Carbon-Equivalent Emissions",
+      "downloads_last_month": null
+    },
+    {
+      "name": "carbr",
+      "version": "0.1.0",
+      "title": "Access the Rural Environmental Registry of Brazil ('CAR')",
       "downloads_last_month": null
     },
     {
@@ -16469,7 +16523,7 @@
     },
     {
       "name": "CausalSpline",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "title": "Nonlinear Causal Dose-Response Estimation via Splines",
       "downloads_last_month": null
     },
@@ -16775,7 +16829,7 @@
     },
     {
       "name": "cclust",
-      "version": "0.6-27",
+      "version": "0.6-28",
       "title": "Convex Clustering Methods and Clustering Indexes",
       "downloads_last_month": null
     },
@@ -17404,6 +17458,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "centralplaces",
+      "version": "0.1.0",
+      "title": "Settlement Hierarchies from Service Inventories and Flows",
+      "downloads_last_month": null
+    },
+    {
       "name": "centrifugeR",
       "version": "0.1.7",
       "title": "Non-Trivial Balance of Centrifuge Rotors",
@@ -17819,7 +17879,7 @@
     },
     {
       "name": "cgmguru",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "title": "Advanced Continuous Glucose Monitoring Analysis with High-Performance C++ Backend",
       "downloads_last_month": null
     },
@@ -17881,6 +17941,12 @@
       "name": "ChainLadder",
       "version": "0.2.21",
       "title": "Statistical Methods and Models for Claims Reserving in General Insurance",
+      "downloads_last_month": null
+    },
+    {
+      "name": "chainlink",
+      "version": "0.1.0",
+      "title": "Chain-Linked Price and Volume Measures",
       "downloads_last_month": null
     },
     {
@@ -18199,7 +18265,7 @@
       "name": "checkmate",
       "version": "2.3.4",
       "title": "Fast and Versatile Argument Checks",
-      "downloads_last_month": 634376
+      "downloads_last_month": 597104
     },
     {
       "name": "checkstring",
@@ -18515,7 +18581,7 @@
     },
     {
       "name": "chmsflow",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "title": "Transforming and Harmonizing CHMS Variables",
       "downloads_last_month": null
     },
@@ -18695,7 +18761,7 @@
     },
     {
       "name": "chron",
-      "version": "2.3-63",
+      "version": "2.3-64",
       "title": "Chronological Objects which Can Handle Dates and Times",
       "downloads_last_month": null
     },
@@ -18775,6 +18841,12 @@
       "name": "CIARA",
       "version": "0.1.0",
       "title": "Cluster Independent Algorithm for Rare Cell Types Identification",
+      "downloads_last_month": null
+    },
+    {
+      "name": "cibec",
+      "version": "0.3.1",
+      "title": "Evidence-Based Review of Unusual Sales Records",
       "downloads_last_month": null
     },
     {
@@ -19675,7 +19747,7 @@
       "name": "cli",
       "version": "3.6.6",
       "title": "Helpers for Developing Command Line Interfaces",
-      "downloads_last_month": 1847010
+      "downloads_last_month": 1719343
     },
     {
       "name": "cliapp",
@@ -20261,7 +20333,7 @@
     },
     {
       "name": "clue",
-      "version": "0.3-68",
+      "version": "0.3-69",
       "title": "Cluster Ensembles",
       "downloads_last_month": null
     },
@@ -21035,7 +21107,7 @@
     },
     {
       "name": "cNORM",
-      "version": "3.7.0",
+      "version": "4.0.0",
       "title": "Continuous Norming",
       "downloads_last_month": null
     },
@@ -21553,6 +21625,12 @@
       "name": "cohetsurr",
       "version": "2.0",
       "title": "Assessing Complex Heterogeneity in Surrogacy",
+      "downloads_last_month": null
+    },
+    {
+      "name": "Cohort2Trajectory",
+      "version": "1.4.0",
+      "title": "Create Patient Trajectories from Clinical Cohorts",
       "downloads_last_month": null
     },
     {
@@ -22297,7 +22375,7 @@
       "name": "commonmark",
       "version": "2.0.0",
       "title": "High Performance CommonMark and Github Markdown Rendering in R",
-      "downloads_last_month": null
+      "downloads_last_month": 500550
     },
     {
       "name": "CommonMean.Copula",
@@ -22642,6 +22720,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "CompositionalPDA",
+      "version": "1.0",
+      "title": "Discriminant Analysis for Compositional Data Using Power Transformations",
+      "downloads_last_month": null
+    },
+    {
       "name": "CompositionalRF",
       "version": "1.7",
       "title": "Multivariate Random Forest with Compositional Responses",
@@ -22708,6 +22792,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "compphysiol",
+      "version": "0.5.6",
+      "title": "Computational Physiology Toolbox",
+      "downloads_last_month": null
+    },
+    {
       "name": "CompQuadForm",
       "version": "1.4.4",
       "title": "Distribution Function of Quadratic Forms in Normal Variables",
@@ -22729,6 +22819,12 @@
       "name": "compstatslib",
       "version": "0.8.0",
       "title": "Interactive 2D and 3D Visualization of Data and Statistical Concepts",
+      "downloads_last_month": null
+    },
+    {
+      "name": "CompStellation",
+      "version": "0.1.0",
+      "title": "Interpretable Star Plots for Compositional Ecological Data",
       "downloads_last_month": null
     },
     {
@@ -23525,7 +23621,7 @@
     },
     {
       "name": "contentvalidR",
-      "version": "0.4.0",
+      "version": "1.0.2",
       "title": "Tools for Substantive and Content Validity Pretesting",
       "downloads_last_month": null
     },
@@ -25327,7 +25423,7 @@
       "name": "cpp11",
       "version": "0.5.5",
       "title": "A C++11 Interface for R's C Interface",
-      "downloads_last_month": 1401811
+      "downloads_last_month": 1304644
     },
     {
       "name": "cpp11armadillo",
@@ -25579,7 +25675,7 @@
       "name": "crayon",
       "version": "1.5.3",
       "title": "Colored Terminal Output",
-      "downloads_last_month": 900287
+      "downloads_last_month": 850856
     },
     {
       "name": "crayons",
@@ -26941,7 +27037,7 @@
       "name": "curl",
       "version": "8.3.0",
       "title": "A Modern and Flexible Web Client for R",
-      "downloads_last_month": 1207650
+      "downloads_last_month": 1103600
     },
     {
       "name": "currencyapi",
@@ -27973,7 +28069,7 @@
       "name": "data.table",
       "version": "1.18.6.1",
       "title": "Extension of 'data.frame'",
-      "downloads_last_month": 714101
+      "downloads_last_month": 664997
     },
     {
       "name": "data.table.threads",
@@ -28111,6 +28207,12 @@
       "name": "DataEditR",
       "version": "1.0.0",
       "title": "An Interactive Editor for Viewing, Entering, Filtering & Editing Data",
+      "downloads_last_month": null
+    },
+    {
+      "name": "dataeuropa",
+      "version": "0.1.1",
+      "title": "Access the 'data.europa.eu' European Open Data Portal",
       "downloads_last_month": null
     },
     {
@@ -28319,7 +28421,7 @@
     },
     {
       "name": "dataRetrieval",
-      "version": "2.7.28",
+      "version": "2.7.29",
       "title": "Retrieval Functions for USGS and EPA Hydrology and Water Quality Data",
       "downloads_last_month": null
     },
@@ -28469,7 +28571,7 @@
     },
     {
       "name": "dataviewR",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "title": "An Interactive and Feature-Rich Data Viewer",
       "downloads_last_month": null
     },
@@ -28511,7 +28613,7 @@
     },
     {
       "name": "date",
-      "version": "1.2-43",
+      "version": "1.2-44",
       "title": "Functions for Handling Dates",
       "downloads_last_month": null
     },
@@ -28747,7 +28849,7 @@
       "name": "DBI",
       "version": "1.4.0",
       "title": "R Database Interface",
-      "downloads_last_month": 531557
+      "downloads_last_month": 501700
     },
     {
       "name": "dbi.table",
@@ -28859,7 +28961,7 @@
     },
     {
       "name": "dbscan",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "title": "Density-Based Spatial Clustering of Applications with Noise (DBSCAN) and Related Algorithms",
       "downloads_last_month": null
     },
@@ -30451,7 +30553,7 @@
       "name": "desc",
       "version": "1.4.3",
       "title": "Manipulate DESCRIPTION Files",
-      "downloads_last_month": 760321
+      "downloads_last_month": 721326
     },
     {
       "name": "DeSciDe",
@@ -31469,7 +31571,7 @@
     },
     {
       "name": "DIDmultiplegtDYN",
-      "version": "2.4.1",
+      "version": "2.4.2",
       "title": "Estimation in Staggered First Switch Designs, where Groups Experience their First Treatment Change at Different Points in Time",
       "downloads_last_month": null
     },
@@ -31615,7 +31717,7 @@
       "name": "diffobj",
       "version": "0.3.10",
       "title": "Diffs for R Objects",
-      "downloads_last_month": null
+      "downloads_last_month": 502566
     },
     {
       "name": "diffr",
@@ -31711,7 +31813,7 @@
       "name": "digest",
       "version": "0.6.39",
       "title": "Create Compact Hash Digests of R Objects",
-      "downloads_last_month": 1012635
+      "downloads_last_month": 951293
     },
     {
       "name": "DigestiveDataSets",
@@ -31889,7 +31991,7 @@
     },
     {
       "name": "Dire",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "title": "Linear Regressions with a Latent Outcome Variable",
       "downloads_last_month": null
     },
@@ -32999,7 +33101,7 @@
     },
     {
       "name": "dmrfit",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "title": "Scalable Bayesian Inference for Discrete Markov Random Fields",
       "downloads_last_month": null
     },
@@ -33760,6 +33862,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "dpdscale",
+      "version": "0.1.0",
+      "title": "Minimum DPD Estimation for Log-Location-Scale Regression Models",
+      "downloads_last_month": null
+    },
+    {
       "name": "dpGMM",
       "version": "1.0.0",
       "title": "Dynamic Programming Based Gaussian Mixture Modelling Tool for 1D and 2D Data",
@@ -33799,7 +33907,7 @@
       "name": "dplyr",
       "version": "1.2.1",
       "title": "A Grammar of Data Manipulation",
-      "downloads_last_month": 1540999
+      "downloads_last_month": 1416844
     },
     {
       "name": "dplyrAssist",
@@ -33839,7 +33947,7 @@
     },
     {
       "name": "DPQ",
-      "version": "0.6-2",
+      "version": "0.6-3",
       "title": "Density, Probability, Quantile ('DPQ') Computations",
       "downloads_last_month": null
     },
@@ -36184,6 +36292,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "ecatools",
+      "version": "0.1.0",
+      "title": "Simulation and Analysis of Elementary Cellular Automata",
+      "downloads_last_month": null
+    },
+    {
       "name": "ecb",
       "version": "0.4.4",
       "title": "Programmatic Access to the European Central Bank's Data Portal",
@@ -36757,6 +36871,12 @@
       "name": "eda4treeR",
       "version": "1.1.0",
       "title": "Experimental Design and Analysis for Tree Improvement",
+      "downloads_last_month": null
+    },
+    {
+      "name": "EDAC",
+      "version": "0.1.0",
+      "title": "Estimation of Distribution Algorithms with Copulas",
       "downloads_last_month": null
     },
     {
@@ -38375,7 +38495,7 @@
     },
     {
       "name": "EMT",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "title": "Exact Multinomial Test: Goodness-of-Fit Test for Discrete Multivariate Data",
       "downloads_last_month": null
     },
@@ -39809,7 +39929,7 @@
     },
     {
       "name": "errors",
-      "version": "0.4.5",
+      "version": "0.4.6",
       "title": "Uncertainty Propagation for R Vectors",
       "downloads_last_month": null
     },
@@ -40138,6 +40258,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "EstimStableSDE",
+      "version": "0.1.0",
+      "title": "Estimation for Stable-Driven Stochastic Differential Equations",
+      "downloads_last_month": null
+    },
+    {
       "name": "estmeansd",
       "version": "1.0.1",
       "title": "Estimating the Sample Mean and Standard Deviation from Commonly Reported Quantiles in Meta-Analysis",
@@ -40459,7 +40585,7 @@
       "name": "evaluate",
       "version": "1.0.5",
       "title": "Parsing and Evaluation Tools that Provide More Details than the Default",
-      "downloads_last_month": 831472
+      "downloads_last_month": 773158
     },
     {
       "name": "EvaluateCore",
@@ -41819,7 +41945,7 @@
     },
     {
       "name": "ezrsurvey",
-      "version": "0.7.1",
+      "version": "0.8.0",
       "title": "Single-Line Helpers for Consumer Survey Analysis",
       "downloads_last_month": null
     },
@@ -42214,12 +42340,6 @@
       "downloads_last_month": null
     },
     {
-      "name": "faersquarterlydata",
-      "version": "1.3.0",
-      "title": "FDA Adverse Event Reporting System Quarterly Data Extracting Tool",
-      "downloads_last_month": null
-    },
-    {
       "name": "FAfA",
       "version": "1.4.1",
       "title": "Factor Analysis for All",
@@ -42565,7 +42685,7 @@
       "name": "farver",
       "version": "2.1.2",
       "title": "High Performance Colour Space Manipulation",
-      "downloads_last_month": 1116693
+      "downloads_last_month": 1045964
     },
     {
       "name": "FAS",
@@ -42901,7 +43021,7 @@
       "name": "fastmap",
       "version": "1.2.0",
       "title": "Fast Data Structures",
-      "downloads_last_month": 914359
+      "downloads_last_month": 862053
     },
     {
       "name": "fastmatch",
@@ -44248,6 +44368,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "fhirviews",
+      "version": "0.5.1",
+      "title": "HL7 FHIR Client and SQL on FHIR View Engine",
+      "downloads_last_month": null
+    },
+    {
       "name": "fHMM",
       "version": "1.4.3",
       "title": "Fitting Hidden Markov Models to Financial Data",
@@ -45175,6 +45301,12 @@
       "name": "fixedCV",
       "version": "0.1.0",
       "title": "Fixed-b Critical Values for Robust Inference with Time Series Data",
+      "downloads_last_month": null
+    },
+    {
+      "name": "fixedincome",
+      "version": "0.1.1",
+      "title": "Fixed Income Models, Calculations, Data Structures and Instruments",
       "downloads_last_month": null
     },
     {
@@ -46267,7 +46399,7 @@
       "name": "fontawesome",
       "version": "0.5.3",
       "title": "Easily Work with 'Font Awesome' Icons",
-      "downloads_last_month": 866299
+      "downloads_last_month": 812983
     },
     {
       "name": "fontBitstreamVera",
@@ -47689,7 +47821,7 @@
       "name": "fs",
       "version": "2.1.0",
       "title": "Cross-Platform File System Operations Based on 'libuv'",
-      "downloads_last_month": 1505976
+      "downloads_last_month": 1629343
     },
     {
       "name": "FSA",
@@ -48419,7 +48551,7 @@
     },
     {
       "name": "futurize",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "title": "Parallelize Common Functions via One Magic Function",
       "downloads_last_month": null
     },
@@ -48749,7 +48881,7 @@
     },
     {
       "name": "galah",
-      "version": "2.4.0",
+      "version": "2.4-1",
       "title": "Biodiversity Data from the GBIF Node Network",
       "downloads_last_month": null
     },
@@ -49277,7 +49409,7 @@
     },
     {
       "name": "GauPro",
-      "version": "0.2.17",
+      "version": "0.2.18",
       "title": "Gaussian Process Fitting",
       "downloads_last_month": null
     },
@@ -49415,7 +49547,7 @@
     },
     {
       "name": "gbm",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "title": "Generalized Boosted Regression Models",
       "downloads_last_month": null
     },
@@ -49805,7 +49937,7 @@
     },
     {
       "name": "gdtools",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "title": "Font Metrics and Font Management Utilities for R Graphics",
       "downloads_last_month": null
     },
@@ -50329,7 +50461,7 @@
       "name": "generics",
       "version": "0.1.4",
       "title": "Common S3 Generics not Provided by Base R Methods Related to Model Fitting",
-      "downloads_last_month": 1137896
+      "downloads_last_month": 1058303
     },
     {
       "name": "GeneScape",
@@ -52019,7 +52151,7 @@
     },
     {
       "name": "ggdiagram",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "title": "Object-Oriented Diagram Plots with 'ggplot2'",
       "downloads_last_month": null
     },
@@ -52234,6 +52366,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "ggforma",
+      "version": "0.1.0",
+      "title": "Professional Graphics and Typography for 'ggplot2'",
+      "downloads_last_month": null
+    },
+    {
       "name": "ggformula",
       "version": "2.0.0",
       "title": "Formula Interface to the Grammar of Graphics",
@@ -52433,7 +52571,7 @@
     },
     {
       "name": "GGIR",
-      "version": "3.4-0",
+      "version": "3.4-1",
       "title": "Raw Accelerometer Data Analysis",
       "downloads_last_month": null
     },
@@ -52727,7 +52865,7 @@
     },
     {
       "name": "ggpattern",
-      "version": "1.3.1",
+      "version": "1.4.1",
       "title": "'ggplot2' Pattern Geoms",
       "downloads_last_month": null
     },
@@ -52783,7 +52921,7 @@
       "name": "ggplot2",
       "version": "4.0.5",
       "title": "Create Elegant Data Visualisations Using the Grammar of Graphics",
-      "downloads_last_month": 1993192
+      "downloads_last_month": 1817558
     },
     {
       "name": "ggplot2.utils",
@@ -52795,6 +52933,12 @@
       "name": "ggplot2movies",
       "version": "0.0.1",
       "title": "Movies Data",
+      "downloads_last_month": null
+    },
+    {
+      "name": "ggplot3d",
+      "version": "0.1.0",
+      "title": "3D Plots in the Grammar of Graphics",
       "downloads_last_month": null
     },
     {
@@ -53410,6 +53554,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "ggumap",
+      "version": "0.1.0",
+      "title": "UMAP Layers for 'ggplot2'",
+      "downloads_last_month": null
+    },
+    {
       "name": "ggupset",
       "version": "0.4.1",
       "title": "Combination Matrix Axis for 'ggplot2' to Create 'UpSet' Plots",
@@ -53987,7 +54137,7 @@
     },
     {
       "name": "gkwdist",
-      "version": "1.1.7",
+      "version": "1.1.10",
       "title": "Generalized Kumaraswamy Distribution Family",
       "downloads_last_month": null
     },
@@ -54661,7 +54811,7 @@
       "name": "glue",
       "version": "1.8.1",
       "title": "Interpreted String Literals",
-      "downloads_last_month": 1600564
+      "downloads_last_month": 1498858
     },
     {
       "name": "glueDo",
@@ -56291,7 +56441,7 @@
     },
     {
       "name": "gratia",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "title": "Graceful 'ggplot'-Based Graphics and Other Functions for GAMs Fitted Using 'mgcv'",
       "downloads_last_month": null
     },
@@ -56641,7 +56791,7 @@
       "name": "gridExtra",
       "version": "2.3.1",
       "title": "Miscellaneous Functions for \"Grid\" Graphics",
-      "downloads_last_month": 752843
+      "downloads_last_month": 704234
     },
     {
       "name": "gridGeometry",
@@ -57385,7 +57535,7 @@
       "name": "gtable",
       "version": "0.3.6",
       "title": "Arrange 'Grobs' in Tables",
-      "downloads_last_month": 1169761
+      "downloads_last_month": 1090676
     },
     {
       "name": "gtakeout",
@@ -57551,7 +57701,7 @@
     },
     {
       "name": "gtregression",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "title": "Tools for Creating Publication-Ready Regression Tables",
       "downloads_last_month": null
     },
@@ -58123,18 +58273,6 @@
       "name": "hal",
       "version": "0.1.4",
       "title": "Agentic Coding Assistants",
-      "downloads_last_month": null
-    },
-    {
-      "name": "hal9001",
-      "version": "0.4.6",
-      "title": "The Scalable Highly Adaptive Lasso",
-      "downloads_last_month": null
-    },
-    {
-      "name": "haldensify",
-      "version": "0.2.8",
-      "title": "Highly Adaptive Lasso Conditional Density Estimation",
       "downloads_last_month": null
     },
     {
@@ -59917,7 +60055,7 @@
       "name": "highr",
       "version": "0.12",
       "title": "Syntax Highlighting for R Source Code",
-      "downloads_last_month": 827754
+      "downloads_last_month": 776151
     },
     {
       "name": "highriskzone",
@@ -60358,10 +60496,16 @@
       "downloads_last_month": null
     },
     {
+      "name": "HMRisk",
+      "version": "1.0.0",
+      "title": "Heavy Metal Contamination and Risk Indices for Environment and Food",
+      "downloads_last_month": null
+    },
+    {
       "name": "hms",
       "version": "1.1.4",
       "title": "Pretty Time of Day",
-      "downloads_last_month": 614185
+      "downloads_last_month": 554910
     },
     {
       "name": "Hmsc",
@@ -60437,7 +60581,7 @@
     },
     {
       "name": "hockeystick",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": "Download and Visualize Essential Global Heating Data",
       "downloads_last_month": null
     },
@@ -61069,7 +61213,7 @@
       "name": "htmltools",
       "version": "0.5.9",
       "title": "Tools for HTML",
-      "downloads_last_month": 941334
+      "downloads_last_month": 880926
     },
     {
       "name": "HTMLUtils",
@@ -61081,7 +61225,7 @@
       "name": "htmlwidgets",
       "version": "1.6.4",
       "title": "HTML Widgets for R",
-      "downloads_last_month": 617466
+      "downloads_last_month": 570729
     },
     {
       "name": "htmxr",
@@ -61207,13 +61351,13 @@
       "name": "httpuv",
       "version": "1.6.17",
       "title": "HTTP and WebSocket Server Library",
-      "downloads_last_month": 567401
+      "downloads_last_month": 535318
     },
     {
       "name": "httr",
       "version": "1.4.9",
       "title": "Tools for Working with URLs and HTTP",
-      "downloads_last_month": 774341
+      "downloads_last_month": 713493
     },
     {
       "name": "httr2",
@@ -61547,7 +61691,7 @@
     },
     {
       "name": "hydromeso",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "title": "Classify Fluvial Mesohabitats from Depth and Velocity",
       "downloads_last_month": null
     },
@@ -64925,7 +65069,7 @@
     },
     {
       "name": "interactions",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "title": "Comprehensive, User-Friendly Toolkit for Probing Interactions",
       "downloads_last_month": null
     },
@@ -65011,6 +65155,12 @@
       "name": "interlineaR",
       "version": "1.0",
       "title": "Importing Interlinearized Corpora and Dictionaries as Produced by Descriptive Linguistics Software",
+      "downloads_last_month": null
+    },
+    {
+      "name": "internetdata",
+      "version": "1.0.0",
+      "title": "Client for the 'InternetData' API",
       "downloads_last_month": null
     },
     {
@@ -66277,7 +66427,7 @@
       "name": "isoband",
       "version": "0.3.0",
       "title": "Generate Isolines and Isobands from Regularly Spaced Elevation Grids",
-      "downloads_last_month": 1147951
+      "downloads_last_month": 1068688
     },
     {
       "name": "isoboost",
@@ -66311,7 +66461,7 @@
     },
     {
       "name": "ISOcodes",
-      "version": "2026.03.28",
+      "version": "2026.12.23",
       "title": "Selected ISO Codes",
       "downloads_last_month": null
     },
@@ -67163,7 +67313,7 @@
     },
     {
       "name": "jdv",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "title": "Lightweight Data Viewer",
       "downloads_last_month": null
     },
@@ -67747,7 +67897,7 @@
       "name": "jquerylib",
       "version": "0.1.4",
       "title": "Obtain 'jQuery' as an HTML Dependency Object",
-      "downloads_last_month": 818091
+      "downloads_last_month": 758222
     },
     {
       "name": "jrc",
@@ -67871,9 +68021,9 @@
     },
     {
       "name": "jsonlite",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "title": "A Simple and Robust JSON Parser and Generator for R",
-      "downloads_last_month": 1460310
+      "downloads_last_month": 1413838
     },
     {
       "name": "jsonNormalize",
@@ -69149,9 +69299,9 @@
     },
     {
       "name": "knitr",
-      "version": "1.52",
+      "version": "1.53",
       "title": "A General-Purpose Package for Dynamic Report Generation in R",
-      "downloads_last_month": 970014
+      "downloads_last_month": 923382
     },
     {
       "name": "knitrBootstrap",
@@ -69901,7 +70051,7 @@
       "name": "labeling",
       "version": "0.4.3",
       "title": "Axis Labeling",
-      "downloads_last_month": 1052862
+      "downloads_last_month": 985766
     },
     {
       "name": "labelled",
@@ -70181,7 +70331,7 @@
     },
     {
       "name": "lame",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "title": "Longitudinal Additive and Multiplicative Effects Models for Networks",
       "downloads_last_month": null
     },
@@ -70561,7 +70711,7 @@
       "name": "later",
       "version": "1.4.8",
       "title": "Utilities for Scheduling Functions to Execute Later with Event Loops",
-      "downloads_last_month": 622637
+      "downloads_last_month": 590008
     },
     {
       "name": "Laterality",
@@ -71680,6 +71830,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "lex1dx",
+      "version": "0.1.3",
+      "title": "Fast 1-D k-Means with a 0.01% Relative Excess SSE Tolerance",
+      "downloads_last_month": null
+    },
+    {
       "name": "LexFindR",
       "version": "1.1.0",
       "title": "Find Related Items and Lexical Dimensions in a Lexicon",
@@ -71962,8 +72118,14 @@
       "downloads_last_month": null
     },
     {
+      "name": "libqe",
+      "version": "0.2.7",
+      "title": "Shared C++ Core for Quantitative Ethnography Packages",
+      "downloads_last_month": null
+    },
+    {
       "name": "libr",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "title": "Libraries, Data Dictionaries, and a Data Step for R",
       "downloads_last_month": null
     },
@@ -71983,6 +72145,12 @@
       "name": "librarysnapshot",
       "version": "0.1.2",
       "title": "Library Snapshot for Packages and Dependencies in Use by Current Session",
+      "downloads_last_month": null
+    },
+    {
+      "name": "libsaemR",
+      "version": "0.1.0",
+      "title": "SAEM Algorithm C++ Library",
       "downloads_last_month": null
     },
     {
@@ -72037,7 +72205,7 @@
       "name": "lifecycle",
       "version": "1.0.5",
       "title": "Manage the Life Cycle of your Package Functions",
-      "downloads_last_month": 1733083
+      "downloads_last_month": 1617258
     },
     {
       "name": "LifeHist",
@@ -72359,7 +72527,7 @@
     },
     {
       "name": "lineagefreq",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "title": "Lineage Frequency Dynamics from Genomic Surveillance Counts",
       "downloads_last_month": null
     },
@@ -72827,7 +72995,7 @@
     },
     {
       "name": "liver",
-      "version": "1.32",
+      "version": "1.33",
       "title": "Toolkit and Datasets for Data Science",
       "downloads_last_month": null
     },
@@ -73039,7 +73207,7 @@
       "name": "lme4",
       "version": "2.1-0",
       "title": "Linear Mixed-Effects Models using 'Eigen' and S4",
-      "downloads_last_month": 540966
+      "downloads_last_month": null
     },
     {
       "name": "lme4breeding",
@@ -74668,6 +74836,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "ltcodes",
+      "version": "0.1.0",
+      "title": "Validate Lithuanian Personal, Company, VAT and Bank Account Codes",
+      "downloads_last_month": null
+    },
+    {
       "name": "lterdatasampler",
       "version": "0.1.1",
       "title": "Educational Dataset Examples from the Long Term Ecological Research Program",
@@ -74851,6 +75025,12 @@
       "name": "lunar",
       "version": "0.2-1",
       "title": "Calculate Lunar Phase & Distance, Seasons and Related Environmental Factors",
+      "downloads_last_month": null
+    },
+    {
+      "name": "lunarcast",
+      "version": "0.3.0",
+      "title": "Calendar Variation Models for Time Series with Moving Holidays",
       "downloads_last_month": null
     },
     {
@@ -75325,7 +75505,7 @@
       "name": "magrittr",
       "version": "2.0.5",
       "title": "A Forward-Pipe Operator for R",
-      "downloads_last_month": 1512569
+      "downloads_last_month": 1412115
     },
     {
       "name": "maGUI",
@@ -75629,7 +75809,7 @@
     },
     {
       "name": "manifoldsR",
-      "version": "0.5.0",
+      "version": "0.8.0",
       "title": "Fast Low-Dimensional Embeddings and Clustering via 'Rust'",
       "downloads_last_month": null
     },
@@ -76891,7 +77071,7 @@
       "name": "matrixStats",
       "version": "1.6.0",
       "title": "Functions that Apply to Rows and Columns of Matrices (and to Vectors)",
-      "downloads_last_month": 616855
+      "downloads_last_month": 591588
     },
     {
       "name": "matrixTests",
@@ -78547,7 +78727,7 @@
       "name": "memoise",
       "version": "2.0.1",
       "title": "'Memoisation' of Functions",
-      "downloads_last_month": 793280
+      "downloads_last_month": 738388
     },
     {
       "name": "memor",
@@ -79123,6 +79303,12 @@
       "name": "metaMA",
       "version": "3.1.3",
       "title": "Meta-Analysis for MicroArrays",
+      "downloads_last_month": null
+    },
+    {
+      "name": "metamatsindiv",
+      "version": "1.0.0",
+      "title": "Mathematical Modeling of Metastases",
       "downloads_last_month": null
     },
     {
@@ -79846,6 +80032,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "mgcpd",
+      "version": "0.1.0",
+      "title": "Multi-Graph Change-Point Detection",
+      "downloads_last_month": null
+    },
+    {
       "name": "mgcv",
       "version": "1.9-5",
       "title": "Mixed GAM Computation Vehicle with Automatic Smoothness Estimation",
@@ -80093,7 +80285,7 @@
     },
     {
       "name": "miapack",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "title": "Marginalization over Incomplete Auxiliaries",
       "downloads_last_month": null
     },
@@ -80665,7 +80857,7 @@
       "name": "mime",
       "version": "0.13",
       "title": "Map Filenames to MIME Types",
-      "downloads_last_month": 1059007
+      "downloads_last_month": 1004439
     },
     {
       "name": "MIMER",
@@ -80903,7 +81095,7 @@
     },
     {
       "name": "minpack.lm",
-      "version": "1.3-0",
+      "version": "1.3-1",
       "title": "R Interface to the Levenberg-Marquardt Nonlinear Least-Squares Algorithm Found in MINPACK, Plus Support for Bounds",
       "downloads_last_month": null
     },
@@ -81911,7 +82103,7 @@
     },
     {
       "name": "mlbench",
-      "version": "2.1-11",
+      "version": "2.1-12",
       "title": "Machine Learning Benchmark Problems",
       "downloads_last_month": null
     },
@@ -82015,6 +82207,12 @@
       "name": "mlergm",
       "version": "0.8.1",
       "title": "Multilevel Exponential-Family Random Graph Models",
+      "downloads_last_month": null
+    },
+    {
+      "name": "mlesky",
+      "version": "0.2.0",
+      "title": "Maximum Likelihood Phylodynamic Inference of Population Size",
       "downloads_last_month": null
     },
     {
@@ -83782,6 +83980,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "monteriskr",
+      "version": "0.1.1",
+      "title": "Bayesian Demand Modeling and Monte Carlo Risk Analysis for Events",
+      "downloads_last_month": null
+    },
+    {
       "name": "moocore",
       "version": "0.3.2",
       "title": "Core Mathematical Functions for Multi-Objective Optimization",
@@ -84263,7 +84467,7 @@
     },
     {
       "name": "movMF",
-      "version": "0.2-11",
+      "version": "0.2-12",
       "title": "Mixtures of von Mises-Fisher Distributions",
       "downloads_last_month": null
     },
@@ -85499,7 +85703,7 @@
     },
     {
       "name": "mudnester",
-      "version": "0.7.8",
+      "version": "0.9.1",
       "title": "Surveillance Data Cleaning and Preparation for Public Health",
       "downloads_last_month": null
     },
@@ -87700,6 +87904,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "NashKG",
+      "version": "0.11.0",
+      "title": "Knowledge Gradient for Finite Nash Equilibrium Search",
+      "downloads_last_month": null
+    },
+    {
       "name": "naspaclust",
       "version": "0.2.2",
       "title": "Nature-Inspired Spatial Clustering",
@@ -89836,6 +90046,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "nlmixr2bayes",
+      "version": "0.0.1",
+      "title": "Bayesian Interface for 'nlmixr2'",
+      "downloads_last_month": null
+    },
+    {
       "name": "nlmixr2data",
       "version": "2.0.10",
       "title": "Nonlinear Mixed Effects Models in Population PK/PD, Data",
@@ -91735,7 +91951,7 @@
       "name": "numDeriv",
       "version": "2016.8-1.1",
       "title": "Accurate Numerical Derivatives",
-      "downloads_last_month": 755208
+      "downloads_last_month": 699233
     },
     {
       "name": "NumericEnsembles",
@@ -92879,7 +93095,7 @@
     },
     {
       "name": "omopgenerics",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "title": "Methods and Classes for the OMOP Common Data Model",
       "downloads_last_month": null
     },
@@ -93721,7 +93937,7 @@
       "name": "openssl",
       "version": "3.0.0",
       "title": "Toolkit for Encryption, Signatures and Certificates Based on OpenSSL",
-      "downloads_last_month": 906850
+      "downloads_last_month": 839546
     },
     {
       "name": "OpenStreetMap",
@@ -94987,7 +95203,7 @@
       "name": "otel",
       "version": "0.3.0",
       "title": "OpenTelemetry R API",
-      "downloads_last_month": 1060039
+      "downloads_last_month": 994838
     },
     {
       "name": "otelsdk",
@@ -95345,7 +95561,7 @@
     },
     {
       "name": "oxcAAR",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "title": "Interface to 'OxCal' Radiocarbon Calibration",
       "downloads_last_month": null
     },
@@ -96274,6 +96490,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "ParallelDSM",
+      "version": "0.5.1",
+      "title": "Resource-Aware Parallel Digital Soil Mapping",
+      "downloads_last_month": null
+    },
+    {
       "name": "ParallelLogger",
       "version": "3.5.1",
       "title": "Support for Parallel Computation, Logging, and Function Automation",
@@ -96833,7 +97055,7 @@
     },
     {
       "name": "pathdb",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "title": "Comprehensive Database for Pathway Enrichment Analysis",
       "downloads_last_month": null
     },
@@ -98041,6 +98263,12 @@
       "name": "pedigreeTools",
       "version": "0.3",
       "title": "Versatile Functions for Working with Pedigrees",
+      "downloads_last_month": null
+    },
+    {
+      "name": "pedkindraw",
+      "version": "1.0.0",
+      "title": "Interactive Pedigree Drawings and Kinship",
       "downloads_last_month": null
     },
     {
@@ -99943,7 +100171,7 @@
       "name": "pillar",
       "version": "1.11.1",
       "title": "Coloured Formatting for Columns",
-      "downloads_last_month": 1286912
+      "downloads_last_month": 1185402
     },
     {
       "name": "pilotr",
@@ -100279,7 +100507,7 @@
       "name": "pkgbuild",
       "version": "1.4.8",
       "title": "Find Tools Needed to Build R Packages",
-      "downloads_last_month": 789704
+      "downloads_last_month": 752962
     },
     {
       "name": "pkgcache",
@@ -100303,7 +100531,7 @@
       "name": "pkgconfig",
       "version": "2.0.3",
       "title": "Private Configuration for 'R' Packages",
-      "downloads_last_month": 1140438
+      "downloads_last_month": 1049730
     },
     {
       "name": "pkgdepends",
@@ -100369,7 +100597,7 @@
       "name": "pkgload",
       "version": "1.5.3",
       "title": "Simulate Package Installation and Attach",
-      "downloads_last_month": 710446
+      "downloads_last_month": 674845
     },
     {
       "name": "pkgmatch",
@@ -101603,7 +101831,7 @@
     },
     {
       "name": "pointcoral",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "title": "Local Point-Count Processing for Coral Photoquadrats",
       "downloads_last_month": null
     },
@@ -102959,7 +103187,7 @@
     },
     {
       "name": "PowRPriori",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "title": "Power Analysis via Data Simulation for (Generalized) Linear Mixed Effects Models",
       "downloads_last_month": null
     },
@@ -103366,6 +103594,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "prcoords",
+      "version": "1.2.0",
+      "title": "People's Rectified Coordinates",
+      "downloads_last_month": null
+    },
+    {
       "name": "prcr",
       "version": "0.2.1",
       "title": "Person-Centered Analysis",
@@ -103505,8 +103739,8 @@
     },
     {
       "name": "predictmeans",
-      "version": "2.0.1",
-      "title": "Predicted Means for Linear and Semiparametric Models",
+      "version": "2.0.2",
+      "title": "Predicted Means for Linear, Mixed and Semiparametric Models",
       "downloads_last_month": null
     },
     {
@@ -103879,7 +104113,7 @@
       "name": "prettyunits",
       "version": "1.2.0",
       "title": "Pretty, Human Readable Formatting of Quantities",
-      "downloads_last_month": 619479
+      "downloads_last_month": 621529
     },
     {
       "name": "prevalence",
@@ -104051,7 +104285,7 @@
     },
     {
       "name": "printify",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "title": "Custom Formatted Console Messages with Timing Support",
       "downloads_last_month": null
     },
@@ -104383,7 +104617,7 @@
       "name": "processx",
       "version": "3.10.0",
       "title": "Execute and Control System Processes",
-      "downloads_last_month": 1027495
+      "downloads_last_month": 959906
     },
     {
       "name": "proclhmm",
@@ -104569,7 +104803,7 @@
       "name": "progress",
       "version": "1.2.3",
       "title": "Terminal Progress Bars",
-      "downloads_last_month": 539494
+      "downloads_last_month": 483777
     },
     {
       "name": "progressify",
@@ -104579,7 +104813,7 @@
     },
     {
       "name": "progressr",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "title": "An Inclusive, Unifying API for Progress Updates",
       "downloads_last_month": null
     },
@@ -104719,7 +104953,7 @@
       "name": "promises",
       "version": "1.5.0",
       "title": "Abstractions for Promise-Based Asynchronous Programming",
-      "downloads_last_month": 585175
+      "downloads_last_month": 551709
     },
     {
       "name": "promor",
@@ -104905,6 +105139,12 @@
       "name": "protag",
       "version": "1.0.0",
       "title": "Search Tagged Peptides & Draw Highlighted Mass Spectra",
+      "downloads_last_month": null
+    },
+    {
+      "name": "protectBayes",
+      "version": "0.1.0",
+      "title": "Bayesian Partially Protected Lasso and Elastic Net Regression",
       "downloads_last_month": null
     },
     {
@@ -105193,7 +105433,7 @@
       "name": "ps",
       "version": "1.9.3",
       "title": "List, Query, Manipulate System Processes",
-      "downloads_last_month": 934517
+      "downloads_last_month": 880164
     },
     {
       "name": "PSAboot",
@@ -106066,6 +106306,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "pubsubr",
+      "version": "1.0.4",
+      "title": "Serverless Publish-Subscribe Interprocess Messaging",
+      "downloads_last_month": null
+    },
+    {
       "name": "pudu",
       "version": "0.1.0",
       "title": "C++ Tools for Cleaning Strings",
@@ -106225,7 +106471,7 @@
       "name": "purrr",
       "version": "1.3.0",
       "title": "Functional Programming Tools",
-      "downloads_last_month": 1062379
+      "downloads_last_month": 999815
     },
     {
       "name": "purrrlyr",
@@ -106552,6 +106798,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "pyport",
+      "version": "0.1.0",
+      "title": "Convert 'Python' Packages into Native 'R' Packages",
+      "downloads_last_month": null
+    },
+    {
       "name": "pyramid",
       "version": "1.5",
       "title": "Draw Population Pyramid",
@@ -106625,7 +106877,7 @@
     },
     {
       "name": "qap",
-      "version": "0.2-0",
+      "version": "0.2-1",
       "title": "Heuristics for the Quadratic Assignment Problem (QAP)",
       "downloads_last_month": null
     },
@@ -107417,7 +107669,7 @@
     },
     {
       "name": "qspquest",
-      "version": "0.1.2",
+      "version": "0.2.2",
       "title": "Pharmacology Model Simulation and Bounded Estimation",
       "downloads_last_month": null
     },
@@ -108190,6 +108442,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "QuipuDocs",
+      "version": "0.3.0",
+      "title": "Batch Letters, Official Documents and Certificates from Templates",
+      "downloads_last_month": null
+    },
+    {
       "name": "quitefastmst",
       "version": "0.9.2",
       "title": "Euclidean and Mutual Reachability Minimum Spanning Trees",
@@ -108496,6 +108754,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "r2lambda",
+      "version": "0.3.0",
+      "title": "Deploy 'R' Scripts as AWS Lambda Functions",
+      "downloads_last_month": null
+    },
+    {
       "name": "r2mlm",
       "version": "0.3.8",
       "title": "R-Squared Measures for Multilevel Models",
@@ -108769,7 +109033,7 @@
       "name": "R6",
       "version": "2.6.1",
       "title": "Encapsulated Classes with Reference Semantics",
-      "downloads_last_month": 1658249
+      "downloads_last_month": 1555293
     },
     {
       "name": "R62S3",
@@ -109081,7 +109345,7 @@
       "name": "ragg",
       "version": "1.6.0",
       "title": "Graphic Devices Based on AGG",
-      "downloads_last_month": 546852
+      "downloads_last_month": 515002
     },
     {
       "name": "RagGrid",
@@ -109379,7 +109643,7 @@
     },
     {
       "name": "randomForestSGT",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "title": "Random Forest Super Greedy Trees",
       "downloads_last_month": null
     },
@@ -109837,7 +110101,7 @@
       "name": "rappdirs",
       "version": "0.3.4",
       "title": "Application Directories: Determine Where to Save Data, Caches, and Logs",
-      "downloads_last_month": 884360
+      "downloads_last_month": 828867
     },
     {
       "name": "rappleads",
@@ -110368,6 +110632,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "raylibr",
+      "version": "6.0.7",
+      "title": "Wrapper for 'raylib', a Simple Library for Video Game Programming",
+      "downloads_last_month": null
+    },
+    {
       "name": "raymolecule",
       "version": "0.9.0",
       "title": "Parse and Render Molecular Structures in 3D",
@@ -110485,6 +110755,12 @@
       "name": "rBDAT",
       "version": "1.1.0",
       "title": "Implementation of BDAT Tree Taper Fortran Functions",
+      "downloads_last_month": null
+    },
+    {
+      "name": "rbe",
+      "version": "0.1.0",
+      "title": "Rule-Based Ensembles",
       "downloads_last_month": null
     },
     {
@@ -110962,6 +111238,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "RcensusPkg",
+      "version": "0.1.6",
+      "title": "Easily Access US Census Bureau Survey and Geographic Data",
+      "downloads_last_month": null
+    },
+    {
       "name": "Rcereal",
       "version": "1.3.2",
       "title": "\"Cereal Headers for R and C++ Serialization\"",
@@ -111385,7 +111667,7 @@
       "name": "RColorBrewer",
       "version": "1.1-3",
       "title": "ColorBrewer Palettes",
-      "downloads_last_month": 1089864
+      "downloads_last_month": 1017834
     },
     {
       "name": "RColorConesa",
@@ -111505,7 +111787,7 @@
       "name": "Rcpp",
       "version": "1.1.2",
       "title": "Seamless R and C++ Integration",
-      "downloads_last_month": 1658430
+      "downloads_last_month": 1546374
     },
     {
       "name": "RCppAD",
@@ -111541,7 +111823,7 @@
       "name": "RcppArmadillo",
       "version": "15.8.1-1",
       "title": "'Rcpp' Integration for the 'Armadillo' Templated Linear Algebra Library",
-      "downloads_last_month": 607974
+      "downloads_last_month": 545272
     },
     {
       "name": "RcppArray",
@@ -111661,7 +111943,7 @@
       "name": "RcppEigen",
       "version": "0.5.0.1-1",
       "title": "'Rcpp' Integration for the 'Eigen' Templated Linear Algebra Library",
-      "downloads_last_month": 1435677
+      "downloads_last_month": 1348762
     },
     {
       "name": "RcppEnsmallen",
@@ -111784,10 +112066,16 @@
       "downloads_last_month": null
     },
     {
+      "name": "RcppOptimLib",
+      "version": "0.0.1",
+      "title": "An Interface to the C++ Numerical Optimization Library 'OptimLib'",
+      "downloads_last_month": null
+    },
+    {
       "name": "RcppParallel",
       "version": "6.2.2",
       "title": "Parallel Programming Tools for 'Rcpp'",
-      "downloads_last_month": 1046857
+      "downloads_last_month": 980983
     },
     {
       "name": "RcppPlanc",
@@ -112385,7 +112673,7 @@
     },
     {
       "name": "rdomains",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "title": "Get the Category of Content Hosted by a Domain",
       "downloads_last_month": null
     },
@@ -112427,7 +112715,7 @@
     },
     {
       "name": "rdrobust",
-      "version": "4.1.3",
+      "version": "4.1.4",
       "title": "Robust Data-Driven Statistical Inference in Regression-Discontinuity Designs",
       "downloads_last_month": null
     },
@@ -112819,7 +113107,7 @@
       "name": "readr",
       "version": "2.2.0",
       "title": "Read Rectangular Text Data",
-      "downloads_last_month": 591784
+      "downloads_last_month": 525013
     },
     {
       "name": "readrba",
@@ -112879,7 +113167,7 @@
       "name": "readxl",
       "version": "1.6.0",
       "title": "Read Excel Files",
-      "downloads_last_month": 773925
+      "downloads_last_month": 677303
     },
     {
       "name": "ready4",
@@ -114997,6 +115285,12 @@
       "name": "restatis",
       "version": "0.4.1",
       "title": "R Wrapper to Access a Wide Range of Germany's Federal Statistical System Databases Based on the GENESIS Web Service RESTful API of the German Federal Statistical Office (Statistisches Bundesamt/Destatis)",
+      "downloads_last_month": null
+    },
+    {
+      "name": "restaurabee",
+      "version": "0.3.0",
+      "title": "Prioritization of Plant Species for Ecological Restoration Using Plant-Pollinator Interaction Networks",
       "downloads_last_month": null
     },
     {
@@ -117283,7 +117577,7 @@
       "name": "rlang",
       "version": "1.3.0",
       "title": "Functions for Base Types and Core R and 'Tidyverse' Features",
-      "downloads_last_month": 2147197
+      "downloads_last_month": 2007122
     },
     {
       "name": "rlas",
@@ -117587,9 +117881,9 @@
     },
     {
       "name": "rmarkdown",
-      "version": "2.32",
+      "version": "2.33",
       "title": "Dynamic Documents for R",
-      "downloads_last_month": 1199364
+      "downloads_last_month": 1145419
     },
     {
       "name": "rmass2",
@@ -117749,7 +118043,7 @@
     },
     {
       "name": "rmedsem",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "title": "Statistical Mediation Analysis for SEMs",
       "downloads_last_month": null
     },
@@ -118169,7 +118463,7 @@
     },
     {
       "name": "rmzqc",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "title": "Creation, Reading and Validation of 'mzqc' Files",
       "downloads_last_month": null
     },
@@ -120323,7 +120617,7 @@
     },
     {
       "name": "Rpoppler",
-      "version": "0.1-3",
+      "version": "0.1-4",
       "title": "PDF Tools Based on Poppler",
       "downloads_last_month": null
     },
@@ -120445,7 +120739,7 @@
       "name": "rprojroot",
       "version": "2.1.2",
       "title": "Finding Files in Project Subdirectories",
-      "downloads_last_month": 601281
+      "downloads_last_month": 588285
     },
     {
       "name": "rprojtree",
@@ -120655,6 +120949,12 @@
       "name": "rr2",
       "version": "1.1.1",
       "title": "R2s for Regression Models",
+      "downloads_last_month": null
+    },
+    {
+      "name": "rrabbit",
+      "version": "0.1.0",
+      "title": "Privacy-Preserving Declarative 'OMOP' Mapping Workbench",
       "downloads_last_month": null
     },
     {
@@ -121609,7 +121909,7 @@
       "name": "rstan",
       "version": "2.39.1",
       "title": "R Interface to Stan",
-      "downloads_last_month": 905186
+      "downloads_last_month": 839718
     },
     {
       "name": "rstanarm",
@@ -121705,7 +122005,7 @@
       "name": "rstudioapi",
       "version": "0.19.0",
       "title": "Safely Access the RStudio API",
-      "downloads_last_month": 586273
+      "downloads_last_month": 536469
     },
     {
       "name": "rstudiothemes",
@@ -121787,7 +122087,7 @@
     },
     {
       "name": "Rsymphony",
-      "version": "0.1-33",
+      "version": "0.1-34",
       "title": "SYMPHONY in R",
       "downloads_last_month": null
     },
@@ -122047,6 +122347,12 @@
       "name": "rtide",
       "version": "0.0.12",
       "title": "Tide Heights",
+      "downloads_last_month": null
+    },
+    {
+      "name": "rtika",
+      "version": "3.4.0",
+      "title": "R Interface to 'Apache Tika'",
       "downloads_last_month": null
     },
     {
@@ -122423,7 +122729,7 @@
     },
     {
       "name": "rumenGP",
-      "version": "0.2.1",
+      "version": "0.2.3",
       "title": "Rumen Gas Production Modeling, Comparison, and Visualization",
       "downloads_last_month": null
     },
@@ -122521,6 +122827,12 @@
       "name": "rurl",
       "version": "3.1.0",
       "title": "Parse, Clean, and Normalize URLs",
+      "downloads_last_month": null
+    },
+    {
+      "name": "rusagi",
+      "version": "0.1.0",
+      "title": "Privacy-Preserving Terminology Mapper for 'OMOP' Vocabularies",
       "downloads_last_month": null
     },
     {
@@ -123133,7 +123445,7 @@
       "name": "S7",
       "version": "1.0.1",
       "title": "An Object Oriented System Meant to Become a Successor to S3 and S4",
-      "downloads_last_month": 1329376
+      "downloads_last_month": 1248469
     },
     {
       "name": "s7contract",
@@ -124195,7 +124507,7 @@
       "name": "sass",
       "version": "0.5.0",
       "title": "Syntactically Awesome Style Sheets ('Sass')",
-      "downloads_last_month": 1235626
+      "downloads_last_month": 1141913
     },
     {
       "name": "sassy",
@@ -124243,6 +124555,12 @@
       "name": "SaturnCoefficient",
       "version": "1.7",
       "title": "Statistical Evaluation of UMAP Dimensionality Reductions",
+      "downloads_last_month": null
+    },
+    {
+      "name": "saunadata",
+      "version": "1.0.0",
+      "title": "Open Data on Sauna and Bathing Culture",
       "downloads_last_month": null
     },
     {
@@ -124519,7 +124837,7 @@
       "name": "scales",
       "version": "1.4.0",
       "title": "Scale Functions for Visualization",
-      "downloads_last_month": 1345838
+      "downloads_last_month": 1256841
     },
     {
       "name": "ScaleSpikeSlab",
@@ -125917,6 +126235,12 @@
       "name": "sdtmval",
       "version": "0.4.1",
       "title": "Validate SDTM Domains",
+      "downloads_last_month": null
+    },
+    {
+      "name": "sdvplotR",
+      "version": "0.3.0",
+      "title": "Sports Team Logo Plots in 'ggplot2', 'gt' and 'reactable'",
       "downloads_last_month": null
     },
     {
@@ -127367,7 +127691,7 @@
     },
     {
       "name": "seriation",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "title": "Infrastructure for Ordering Objects Using Seriation",
       "downloads_last_month": null
     },
@@ -128117,7 +128441,7 @@
     },
     {
       "name": "shapr",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "title": "Prediction Explanation with Dependence-Aware Shapley Values",
       "downloads_last_month": null
     },
@@ -128311,7 +128635,7 @@
       "name": "shiny",
       "version": "1.16.1",
       "title": "Web Application Framework for R",
-      "downloads_last_month": 865393
+      "downloads_last_month": 817445
     },
     {
       "name": "shiny.blueprint",
@@ -129538,6 +129862,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "sightlines",
+      "version": "0.1.0",
+      "title": "Visibility Analysis on Terrain Rasters",
+      "downloads_last_month": null
+    },
+    {
       "name": "sigInt",
       "version": "0.2.0",
       "title": "Estimate the Parameters of a Discrete Crisis-Bargaining Game",
@@ -130678,6 +131008,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "siopr",
+      "version": "0.1.0",
+      "title": "Brazilian Federal Budget ('SIOP') and Parliamentary Amendments",
+      "downloads_last_month": null
+    },
+    {
       "name": "SIP",
       "version": "0.1.0",
       "title": "Single-Iteration Permutation for Large-Scale Biobank Data",
@@ -131159,7 +131495,7 @@
     },
     {
       "name": "slam",
-      "version": "0.1-57",
+      "version": "0.1-58",
       "title": "Sparse Lightweight Arrays and Matrices",
       "downloads_last_month": null
     },
@@ -133825,6 +134161,12 @@
       "name": "spatialCatalogueViewer",
       "version": "0.2.1",
       "title": "A 'Shiny' Tool to Create Interactive Catalogues for Geospatial Data",
+      "downloads_last_month": null
+    },
+    {
+      "name": "spatialcluster",
+      "version": "0.3.0",
+      "title": "Spatially Contiguous Clustering with the 'Redcap' Algorithm",
       "downloads_last_month": null
     },
     {
@@ -136657,7 +136999,7 @@
       "name": "StanHeaders",
       "version": "2.39.2",
       "title": "C++ Header Files for Stan",
-      "downloads_last_month": 948361
+      "downloads_last_month": 884796
     },
     {
       "name": "staninside",
@@ -138161,7 +138503,7 @@
     },
     {
       "name": "stratigraphr",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "title": "Archaeological Stratigraphy and Chronological Sequences",
       "downloads_last_month": null
     },
@@ -138221,7 +138563,7 @@
     },
     {
       "name": "StreamCatTools",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "title": "Tools for Working with 'StreamCat' and 'LakeCat' Data",
       "downloads_last_month": null
     },
@@ -138367,7 +138709,7 @@
       "name": "stringi",
       "version": "1.8.9",
       "title": "Fast and Portable Character String Processing Facilities",
-      "downloads_last_month": 971891
+      "downloads_last_month": 911275
     },
     {
       "name": "stringmagic",
@@ -138379,7 +138721,7 @@
       "name": "stringr",
       "version": "1.6.0",
       "title": "Simple, Consistent Wrappers for Common String Operations",
-      "downloads_last_month": 946617
+      "downloads_last_month": 882740
     },
     {
       "name": "stringSAS",
@@ -139391,7 +139733,7 @@
     },
     {
       "name": "surveydown",
-      "version": "1.4.0",
+      "version": "1.6.0",
       "title": "Markdown-Based Programmable Surveys Using 'Quarto' and 'shiny'",
       "downloads_last_month": null
     },
@@ -139699,12 +140041,6 @@
       "name": "survmixer",
       "version": "1.3",
       "title": "Design of Clinical Trials with Survival Endpoints Based on Binary Responses",
-      "downloads_last_month": null
-    },
-    {
-      "name": "survML",
-      "version": "1.2.0",
-      "title": "Tools for Flexible Survival Analysis Using Machine Learning",
       "downloads_last_month": null
     },
     {
@@ -140155,6 +140491,12 @@
       "name": "svydiags",
       "version": "0.7",
       "title": "Regression Model Diagnostics for Survey Data",
+      "downloads_last_month": null
+    },
+    {
+      "name": "svylearn",
+      "version": "0.3.1",
+      "title": "Design-Consistent Statistical Learning, Calibration, and Inference for Complex Surveys",
       "downloads_last_month": null
     },
     {
@@ -140761,7 +141103,7 @@
       "name": "sys",
       "version": "3.4.3",
       "title": "Powerful and Reliable Tools for Running System Commands in R",
-      "downloads_last_month": 587226
+      "downloads_last_month": 543571
     },
     {
       "name": "sysAgNPs",
@@ -140821,7 +141163,7 @@
       "name": "systemfonts",
       "version": "1.3.6",
       "title": "System Native Font Finding",
-      "downloads_last_month": 603249
+      "downloads_last_month": 564750
     },
     {
       "name": "SystemicR",
@@ -141011,7 +141353,7 @@
     },
     {
       "name": "tableParser",
-      "version": "1.0.5",
+      "version": "1.0.7",
       "title": "Parse Tabled Content to Text Vector and Extract Statistical Standard Results",
       "downloads_last_month": null
     },
@@ -141029,7 +141371,7 @@
     },
     {
       "name": "tables",
-      "version": "0.9.35",
+      "version": "0.9.36",
       "title": "Formula-Driven Table Generation",
       "downloads_last_month": null
     },
@@ -141539,7 +141881,7 @@
     },
     {
       "name": "tau",
-      "version": "0.0-29",
+      "version": "0.0-30",
       "title": "Text Analysis Utilities",
       "downloads_last_month": null
     },
@@ -141833,7 +142175,7 @@
     },
     {
       "name": "tcpl",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "title": "ToxCast Data Analysis Pipeline",
       "downloads_last_month": null
     },
@@ -142723,7 +143065,7 @@
       "name": "testthat",
       "version": "3.3.2",
       "title": "Unit Testing for R",
-      "downloads_last_month": 629767
+      "downloads_last_month": 597978
     },
     {
       "name": "testthatdocs",
@@ -143017,7 +143359,7 @@
       "name": "textshaping",
       "version": "1.1.0",
       "title": "Bindings to the 'HarfBuzz' and 'Fribidi' Libraries for Text Shaping",
-      "downloads_last_month": 634027
+      "downloads_last_month": 608578
     },
     {
       "name": "textstem",
@@ -143611,7 +143953,7 @@
       "name": "tibble",
       "version": "3.3.1",
       "title": "Simple Data Frames",
-      "downloads_last_month": 1445246
+      "downloads_last_month": 1331832
     },
     {
       "name": "tibbletime",
@@ -144223,7 +144565,7 @@
       "name": "tidyr",
       "version": "1.3.2",
       "title": "Tidy Messy Data",
-      "downloads_last_month": 954127
+      "downloads_last_month": 878239
     },
     {
       "name": "tidyrates",
@@ -144277,7 +144619,7 @@
       "name": "tidyselect",
       "version": "1.2.1",
       "title": "Select from a Set of Strings",
-      "downloads_last_month": 938674
+      "downloads_last_month": 871135
     },
     {
       "name": "tidySEM",
@@ -144433,7 +144775,7 @@
       "name": "tidyverse",
       "version": "2.0.0",
       "title": "Easily Install and Load the 'Tidyverse'",
-      "downloads_last_month": 708001
+      "downloads_last_month": 620032
     },
     {
       "name": "tidyvpc",
@@ -144623,7 +144965,7 @@
     },
     {
       "name": "TimeDepFrail",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "title": "Time Dependent Shared Frailty Cox Model",
       "downloads_last_month": null
     },
@@ -144943,7 +145285,7 @@
       "name": "tinytex",
       "version": "0.62",
       "title": "Helper Functions to Install and Maintain TeX Live, and Compile LaTeX Documents",
-      "downloads_last_month": 876435
+      "downloads_last_month": 805152
     },
     {
       "name": "tinythemes",
@@ -145211,7 +145553,7 @@
     },
     {
       "name": "tm",
-      "version": "0.7-20",
+      "version": "0.7-21",
       "title": "Text Mining Package",
       "downloads_last_month": null
     },
@@ -145729,6 +146071,12 @@
       "name": "TopKSignal",
       "version": "1.0",
       "title": "A Convex Optimization Tool for Signal Reconstruction from Multiple Ranked Lists",
+      "downloads_last_month": null
+    },
+    {
+      "name": "topo",
+      "version": "0.1.0",
+      "title": "Evaluating Gap and Residue Topologies in Sequence Alignments",
       "downloads_last_month": null
     },
     {
@@ -146332,6 +146680,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "TrajectoryMarkovAnalysis",
+      "version": "1.2.0",
+      "title": "Estimate and Simulate Discrete Patient Trajectories",
+      "downloads_last_month": null
+    },
+    {
       "name": "trajmsm",
       "version": "0.1.7",
       "title": "Marginal Structural Models with Latent Class Growth Analysis of Treatment Trajectories",
@@ -146471,7 +146825,7 @@
     },
     {
       "name": "transfRgov",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "title": "Acquisition and Reading of Brazilian Federal Government Fund Transfers",
       "downloads_last_month": null
     },
@@ -147041,7 +147395,7 @@
     },
     {
       "name": "TRexSelector",
-      "version": "2.0.3",
+      "version": "2.1.0",
       "title": "T-Rex Selector: High-Dimensional Variable Selection and FDR Control",
       "downloads_last_month": null
     },
@@ -147713,7 +148067,7 @@
     },
     {
       "name": "tseries",
-      "version": "0.10-63",
+      "version": "0.10-64",
       "title": "Time Series Analysis and Computational Finance",
       "downloads_last_month": null
     },
@@ -147959,7 +148313,7 @@
     },
     {
       "name": "TSP",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "title": "Infrastructure for the Traveling Salesperson Problem",
       "downloads_last_month": null
     },
@@ -148043,7 +148397,7 @@
     },
     {
       "name": "tssim",
-      "version": "0.2.7",
+      "version": "0.3.1",
       "title": "Simulation of Daily and Monthly Time Series",
       "downloads_last_month": null
     },
@@ -148834,12 +149188,6 @@
       "downloads_last_month": null
     },
     {
-      "name": "txshift",
-      "version": "0.4.0",
-      "title": "Efficient Estimation of the Causal Effects of Stochastic Interventions",
-      "downloads_last_month": null
-    },
-    {
       "name": "txtplot",
       "version": "1.0-5",
       "title": "Text Based Plots",
@@ -149471,7 +149819,7 @@
     },
     {
       "name": "Unicode",
-      "version": "17.0.0-1",
+      "version": "18.0.0-1",
       "title": "Unicode Data and Utilities",
       "downloads_last_month": null
     },
@@ -149639,7 +149987,7 @@
     },
     {
       "name": "units",
-      "version": "1.1-1",
+      "version": "1.1-2",
       "title": "Measurement Units for R Vectors",
       "downloads_last_month": null
     },
@@ -150277,7 +150625,7 @@
       "name": "utf8",
       "version": "1.2.6",
       "title": "Unicode Text Processing",
-      "downloads_last_month": 1143422
+      "downloads_last_month": 1052756
     },
     {
       "name": "utf8ify",
@@ -150385,12 +150733,6 @@
       "name": "vaccinationimpact",
       "version": "0.1.0",
       "title": "Impact Study of Vaccination Campaigns",
-      "downloads_last_month": null
-    },
-    {
-      "name": "vaccine",
-      "version": "1.4.0",
-      "title": "Statistical Tools for Immune Correlates Analysis of Vaccine Clinical Trial Data",
       "downloads_last_month": null
     },
     {
@@ -151159,7 +151501,7 @@
       "name": "vctrs",
       "version": "0.7.4",
       "title": "Vector Helpers",
-      "downloads_last_month": 1724734
+      "downloads_last_month": 1616239
     },
     {
       "name": "vctsfr",
@@ -151307,7 +151649,7 @@
     },
     {
       "name": "vecvec",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "title": "Construct Mixed Type Data Structures with Vectors of Vectors",
       "downloads_last_month": null
     },
@@ -151855,7 +152197,7 @@
       "name": "viridisLite",
       "version": "0.4.3",
       "title": "Colorblind-Friendly Color Maps (Lite Version)",
-      "downloads_last_month": 1116971
+      "downloads_last_month": 1041182
     },
     {
       "name": "ViroReportR",
@@ -152494,6 +152836,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "vpndetection",
+      "version": "1.0.0",
+      "title": "Client for the 'VPNDetection' API",
+      "downloads_last_month": null
+    },
+    {
       "name": "vprint",
       "version": "1.5",
       "title": "More Flexible Form of Boolean Verbose",
@@ -152509,7 +152857,7 @@
       "name": "vroom",
       "version": "1.7.1",
       "title": "Read and Write Rectangular Text Data Quickly",
-      "downloads_last_month": 525653
+      "downloads_last_month": null
     },
     {
       "name": "vrpr",
@@ -154429,7 +154777,7 @@
       "name": "withr",
       "version": "3.0.3",
       "title": "Run Code 'With' Temporarily Modified Global State",
-      "downloads_last_month": 1560959
+      "downloads_last_month": 1469637
     },
     {
       "name": "wizaRdry",
@@ -155014,6 +155362,12 @@
       "downloads_last_month": null
     },
     {
+      "name": "WRite",
+      "version": "0.4.0",
+      "title": "Manipulate Word Documents",
+      "downloads_last_month": null
+    },
+    {
       "name": "writeAlizer",
       "version": "1.7.4",
       "title": "Generate Predicted Writing Quality Scores",
@@ -155425,7 +155779,7 @@
       "name": "xfun",
       "version": "0.64",
       "title": "Supporting Functions for Packages Maintained by 'Yihui Xie'",
-      "downloads_last_month": 1102733
+      "downloads_last_month": 1030654
     },
     {
       "name": "xgb2sql",
@@ -155599,7 +155953,7 @@
       "name": "xml2",
       "version": "1.6.0",
       "title": "Parse XML",
-      "downloads_last_month": 669457
+      "downloads_last_month": 635250
     },
     {
       "name": "XML2R",
@@ -156049,7 +156403,7 @@
       "name": "yaml",
       "version": "2.3.12",
       "title": "Methods to Convert R Data to YAML and Back",
-      "downloads_last_month": 857703
+      "downloads_last_month": 794176
     },
     {
       "name": "yaml12",
@@ -156649,7 +157003,7 @@
       "name": "zoo",
       "version": "1.9-1",
       "title": "S3 Infrastructure for Regular and Irregular Time Series (Z's Ordered Observations)",
-      "downloads_last_month": 639367
+      "downloads_last_month": 580670
     },
     {
       "name": "ZooID",
